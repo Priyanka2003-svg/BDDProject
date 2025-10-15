@@ -8,7 +8,9 @@ import io.cucumber.junit.CucumberOptions;
     features = "src/test/resources/",
     glue = "stepdef",   
     plugin = {
-        "pretty", "html:target/html-report.html"
+        "pretty", "html:target/html-report.html",
+        "io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"
+        
     },
     monochrome = true
 )
